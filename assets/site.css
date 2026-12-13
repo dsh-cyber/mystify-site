@@ -1131,3 +1131,6 @@ address{font-style:normal}
 @media (max-width:760px){.lgrid--c2,.lgrid--c4,.lgrid--c5{grid-template-columns:1fr 1fr}.lgroup .lgrid a{border-right:1px solid var(--line)!important}.lgroup .lgrid a:nth-child(2n){border-right:0!important}.lgroup .lgrid a.lgrid__all{border-right:0!important}}
 @media (max-width:1040px){.dd--grid{min-width:0;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.dd__h{white-space:normal}}
 .stack>.tile--wide{grid-column:1/-1}
+
+.lgrid--c3{grid-template-columns:repeat(3,minmax(0,1fr))}.lgroup .lgrid--c3 a:nth-child(3n){border-right:0}
+@media (max-width:760px){.lgrid--c3{grid-template-columns:1fr 1fr}}
